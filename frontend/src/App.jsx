@@ -50,7 +50,7 @@ function App() {
       // CREATE: Save guest in MongoDB
       if (editingId === null) {
         const response = await fetch(
-          "http://localhost:5000/api/guests",
+          "https://hotel-guest-management-system.onrender.com/api/guests",
           {
             method: "POST",
             headers: {
